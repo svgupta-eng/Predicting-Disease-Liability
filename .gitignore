@@ -1,0 +1,11 @@
+.DS_Store
+.ipynb_checkpoints/
+*.log
+*.nosex
+temp_*
+prs_snps_*.txt
+snps_p_*.txt
+snps_best*.txt
+prs_tune_*.sscore
+prs_test_final.sscore
+my_coord.txt
