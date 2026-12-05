@@ -1,0 +1,4 @@
+trait,n_sig_snps,sig_in_bcell_atac,pct_sig_in_peak,matched_bg_pct,matched_fold_enrichment,empirical_p,fisher_or,fisher_p
+Height,220,9,4.09,2.07,1.98,0.032,1.87,0.0801028583313264
+RA_Okada2014,115,7,6.09,2.85,2.14,0.0589,2.89,0.014302713313613715
+SCZ_PGC2,1,0,0.0,2.4,0.0,1.0,0.0,1.0
